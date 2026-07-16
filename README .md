@@ -25,7 +25,7 @@ KPI cards for Avg Engagement Score, Avg Campaign Duration, and Total Leads, foll
 
 ---
 
-## Key Insights
+## 📈Key Insights
 
 - **Campaign duration doesn't move ROI.** The Avg ROI by Duration line is flat and noisy across the full 1–30 day range — no upward or downward trend. Shorter campaigns perform just as well as longer ones, suggesting spend is better optimized on channel/segment mix than campaign length.
 - **Customer Segment and Target Audience are independent dimensions, not proxies for each other.** They only match on the same value in ~20% of campaigns, and the revenue heatmap confirms it — high-revenue cells are scattered, not concentrated on a clean diagonal. Both fields carry distinct signal and are worth targeting separately.
@@ -34,7 +34,7 @@ KPI cards for Avg Engagement Score, Avg Campaign Duration, and Total Leads, foll
 
 ---
 
-## Dataset
+## 📊Dataset
 
 - **Source:** [Nykaa Marketing Campaign Performance Dataset, Kaggle](https://www.kaggle.com/datasets/nalisha/nykaa-marketing-campaign-performance-dataset) (CC0, simulated data)
 - **Size:** 55,555 campaigns, 16 columns — Campaign_ID, Campaign_Type, Target_Audience, Duration, Channel_Used, Impressions, Clicks, Leads, Conversions, Revenue, Acquisition_Cost, ROI, Language, Engagement_Score, Customer_Segment, Date
@@ -47,12 +47,12 @@ KPI cards for Avg Engagement Score, Avg Campaign Duration, and Total Leads, foll
 
 ---
 
-## Tools Used
+## 🛠️Tools Used
 Power BI Desktop — Power Query (data cleaning, splitting, unpivoting), Data Modeling (star-schema relationships), DAX (measures, calculated columns).
 
 ---
 
-## Files
+## 📁Files
 - `Nykaa_Dashboard.pbix` — the Power BI file
 - `data/nykaa_campaign_data.csv` — source dataset
 - `images/` — dashboard page screenshots
